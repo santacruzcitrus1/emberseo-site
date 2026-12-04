@@ -1,23 +1,17 @@
 {
-  "last_updated": "2026-12-04T12:35:18.081384",
+  "last_updated": "2026-12-04T15:00:33.648841",
   "zips": {
     "95076": {
       "total": 19,
       "median_rent": 3125,
-      "avg_rent": 3283,
-      "min_rent": 2300,
+      "avg_rent": 3256,
+      "min_rent": 2175,
       "max_rent": 4302,
       "by_beds": {
-        "0": {
-          "count": 1,
-          "median": 2500,
-          "min": 2500,
-          "max": 2500
-        },
         "1": {
-          "count": 2,
-          "median": 2449,
-          "min": 2300,
+          "count": 3,
+          "median": 2300,
+          "min": 2175,
           "max": 2599
         },
         "2": {
@@ -37,7 +31,7 @@
         "1": {
           "count": 7,
           "median": 2895,
-          "min": 2300,
+          "min": 2175,
           "max": 3900
         },
         "1.5": {
@@ -55,16 +49,16 @@
       },
       "by_type": {
         "APARTMENT": {
-          "count": 2,
-          "median": 2499
+          "count": 3,
+          "median": 2400
         },
         "CONDOS": {
           "count": 2,
           "median": 3125
         },
         "SINGLE_FAMILY": {
-          "count": 7,
-          "median": 3650
+          "count": 6,
+          "median": 3775
         },
         "TOWNHOMES": {
           "count": 1,
@@ -85,8 +79,24 @@
           "source": "zillow",
           "first_seen": "2026-10-23",
           "last_seen": "2026-11-23",
-          "consecutive_misses": 1,
+          "consecutive_misses": 2,
           "status": "missing"
+        },
+        {
+          "address": "601-605 & 609 Tuttle Ave",
+          "city": "Watsonville",
+          "price": 2175,
+          "beds": 1,
+          "baths": 1,
+          "sqft": null,
+          "type": "APARTMENT",
+          "days_on_market": null,
+          "url": "https://www.zillow.com/b/tuttle-watsonville-ca-C8vRMK/",
+          "source": "zillow",
+          "first_seen": "2026-12-04",
+          "last_seen": "2026-12-04",
+          "consecutive_misses": 0,
+          "status": "active"
         },
         {
           "address": "164 Amesti Rd",
@@ -113,13 +123,13 @@
           "baths": 1.5,
           "sqft": null,
           "type": "APARTMENT",
-          "days_on_market": 16,
+          "days_on_market": 27,
           "url": "https://www.zillow.com/apartments/watsonville-ca/miles-lane-apartments/CtgFW5/",
           "source": "zillow",
           "first_seen": "2026-11-22",
-          "last_seen": "2026-11-23",
-          "consecutive_misses": 1,
-          "status": "missing"
+          "last_seen": "2026-12-04",
+          "consecutive_misses": 0,
+          "status": "active"
         },
         {
           "address": "Miles Lane Apartments, 140 & 146 Miles Ln",
@@ -134,8 +144,8 @@
           "source": "zillow",
           "first_seen": "2026-11-20",
           "last_seen": "2026-12-04",
-          "consecutive_misses": 0,
-          "status": "active"
+          "consecutive_misses": 1,
+          "status": "missing"
         },
         {
           "address": "380 Whippet Run Unit Studio",
@@ -151,8 +161,8 @@
           "source": "realtor",
           "first_seen": "2026-11-09",
           "last_seen": "2026-12-04",
-          "consecutive_misses": 0,
-          "status": "active"
+          "consecutive_misses": 1,
+          "status": "missing"
         },
         {
           "address": "228 Altivo Ave",
@@ -185,7 +195,7 @@
           "source": "zillow",
           "first_seen": "2026-10-15",
           "last_seen": "2026-11-23",
-          "consecutive_misses": 1,
+          "consecutive_misses": 2,
           "status": "missing"
         },
         {
@@ -237,7 +247,7 @@
           "source": "realtor",
           "first_seen": "2026-08-31",
           "last_seen": "2026-11-23",
-          "consecutive_misses": 1,
+          "consecutive_misses": 2,
           "status": "missing"
         },
         {
@@ -254,7 +264,7 @@
           "source": "realtor",
           "first_seen": "2026-11-20",
           "last_seen": "2026-11-23",
-          "consecutive_misses": 1,
+          "consecutive_misses": 2,
           "status": "missing"
         },
         {
@@ -273,22 +283,6 @@
           "last_seen": "2026-12-04",
           "consecutive_misses": 0,
           "status": "active"
-        },
-        {
-          "address": "1222 Stockton Ave, San Jose, CA 95126",
-          "city": "Watsonville",
-          "price": 3470,
-          "beds": 3,
-          "baths": 2,
-          "sqft": 1800,
-          "type": "SINGLE_FAMILY",
-          "days_on_market": 10,
-          "url": "https://www.zillow.com/homedetails/1222-Stockton-Ave-San-Jose-CA-95126/2068650690_zpid/",
-          "source": "zillow",
-          "first_seen": "2026-11-22",
-          "last_seen": "2026-11-22",
-          "consecutive_misses": 2,
-          "status": "missing"
         },
         {
           "address": "10 Allston Way",
@@ -338,23 +332,6 @@
           "source": "realtor",
           "first_seen": "2026-11-20",
           "last_seen": "2026-11-23",
-          "consecutive_misses": 1,
-          "status": "missing"
-        },
-        {
-          "address": "10 Parker Dr",
-          "city": "Watsonville",
-          "price": 4250,
-          "beds": 4,
-          "baths": 2,
-          "sqft": 1648,
-          "type": "SINGLE_FAMILY",
-          "days_on_market": 180,
-          "url": "https://www.realtor.com/rentals/details/10-Parker-Dr_Watsonville_CA_95076_M17703-59612",
-          "year_built": 1985,
-          "source": "realtor",
-          "first_seen": "2026-10-13",
-          "last_seen": "2026-11-22",
           "consecutive_misses": 2,
           "status": "missing"
         },
@@ -372,7 +349,7 @@
           "source": "realtor",
           "first_seen": "2026-07-01",
           "last_seen": "2026-11-23",
-          "consecutive_misses": 1,
+          "consecutive_misses": 2,
           "status": "missing"
         },
         {
@@ -389,7 +366,7 @@
           "source": "realtor",
           "first_seen": "2026-08-26",
           "last_seen": "2026-11-23",
-          "consecutive_misses": 1,
+          "consecutive_misses": 2,
           "status": "missing"
         },
         {
@@ -457,22 +434,6 @@
           "source": "realtor",
           "first_seen": "2026-10-15",
           "last_seen": "2026-11-23",
-          "consecutive_misses": 1,
-          "status": "missing"
-        },
-        {
-          "address": "Watsonville, CA 95076",
-          "city": "Watsonville",
-          "price": 4900,
-          "beds": 3,
-          "baths": 2,
-          "sqft": 2300,
-          "type": "APARTMENT",
-          "days_on_market": null,
-          "url": "https://www.zillow.com/homedetails/Watsonville-CA-95076/465902744_zpid/",
-          "source": "zillow",
-          "first_seen": "2026-11-22",
-          "last_seen": "2026-11-22",
           "consecutive_misses": 2,
           "status": "missing"
         },
@@ -490,7 +451,7 @@
           "source": "realtor",
           "first_seen": "2026-05-13",
           "last_seen": "2026-11-23",
-          "consecutive_misses": 1,
+          "consecutive_misses": 2,
           "status": "missing"
         },
         {
@@ -559,7 +520,7 @@
           "source": "realtor",
           "first_seen": "2026-11-05",
           "last_seen": "2026-11-23",
-          "consecutive_misses": 1,
+          "consecutive_misses": 2,
           "status": "missing"
         },
         {
@@ -587,7 +548,7 @@
           "baths": null,
           "sqft": null,
           "type": "APARTMENT",
-          "days_on_market": 85,
+          "days_on_market": 86,
           "url": "https://www.realtor.com/rentals/details/445-Main-St_Watsonville_CA_95076_M90099-36233",
           "year_built": null,
           "also_on_zillow": true,
@@ -634,8 +595,61 @@
           "status": "active"
         }
       ],
-      "recently_rented": [],
-      "rented_count": 0
+      "recently_rented": [
+        {
+          "address": "1222 Stockton Ave, San Jose, CA 95126",
+          "city": "Watsonville",
+          "price": 3470,
+          "beds": 3,
+          "baths": 2,
+          "sqft": 1800,
+          "type": "SINGLE_FAMILY",
+          "days_on_market": 10,
+          "url": "https://www.zillow.com/homedetails/1222-Stockton-Ave-San-Jose-CA-95126/2068650690_zpid/",
+          "source": "zillow",
+          "first_seen": "2026-11-22",
+          "last_seen": "2026-11-22",
+          "consecutive_misses": 3,
+          "status": "rented",
+          "removed_date": "2026-12-04"
+        },
+        {
+          "address": "10 Parker Dr",
+          "city": "Watsonville",
+          "price": 4250,
+          "beds": 4,
+          "baths": 2,
+          "sqft": 1648,
+          "type": "SINGLE_FAMILY",
+          "days_on_market": 180,
+          "url": "https://www.realtor.com/rentals/details/10-Parker-Dr_Watsonville_CA_95076_M17703-59612",
+          "year_built": 1985,
+          "source": "realtor",
+          "first_seen": "2026-10-13",
+          "last_seen": "2026-11-22",
+          "consecutive_misses": 3,
+          "status": "rented",
+          "removed_date": "2026-12-04"
+        },
+        {
+          "address": "Watsonville, CA 95076",
+          "city": "Watsonville",
+          "price": 4900,
+          "beds": 3,
+          "baths": 2,
+          "sqft": 2300,
+          "type": "APARTMENT",
+          "days_on_market": null,
+          "url": "https://www.zillow.com/homedetails/Watsonville-CA-95076/465902744_zpid/",
+          "source": "zillow",
+          "first_seen": "2026-11-22",
+          "last_seen": "2026-11-22",
+          "consecutive_misses": 3,
+          "status": "rented",
+          "removed_date": "2026-12-04"
+        }
+      ],
+      "rented_count": 3
     },
     "95019": {
       "total": 3,
@@ -687,38 +701,6 @@
       },
       "listings": [
         {
-          "address": "109 E High St #A",
-          "city": "Watsonville",
-          "price": 2250,
-          "beds": 1,
-          "baths": 1,
-          "sqft": 500,
-          "type": "APARTMENT",
-          "days_on_market": 25,
-          "url": "https://www.zillow.com/homedetails/109-E-High-St-A-Watsonville-CA-95076/450553548_zpid/",
-          "source": "zillow",
-          "first_seen": "2026-11-22",
-          "last_seen": "2026-11-22",
-          "consecutive_misses": 2,
-          "status": "missing"
-        },
-        {
-          "address": "164 Amesti Rd",
-          "city": "Watsonville",
-          "price": 2300,
-          "beds": 1,
-          "baths": 1,
-          "sqft": 690,
-          "type": "SINGLE_FAMILY",
-          "days_on_market": 17,
-          "url": "https://www.zillow.com/homedetails/164-Amesti-Rd-Watsonville-CA-95076/16143900_zpid/",
-          "source": "zillow",
-          "first_seen": "2026-11-22",
-          "last_seen": "2026-11-22",
-          "consecutive_misses": 2,
-          "status": "missing"
-        },
-        {
           "address": "222 Manfre Rd #B",
           "city": "Watsonville",
           "price": 2950,
@@ -731,86 +713,6 @@
           "source": "zillow",
           "first_seen": "2026-10-11",
           "last_seen": "2026-11-23",
-          "consecutive_misses": 1,
-          "status": "missing"
-        },
-        {
-          "address": "407 Winchester Dr",
-          "city": "Watsonville",
-          "price": 2950,
-          "beds": 2,
-          "baths": 2,
-          "sqft": 1450,
-          "type": "APARTMENT",
-          "days_on_market": 18,
-          "url": "https://www.zillow.com/homedetails/407-Winchester-Dr-Watsonville-CA-95076/16114941_zpid/",
-          "source": "zillow",
-          "first_seen": "2026-11-22",
-          "last_seen": "2026-11-22",
-          "consecutive_misses": 2,
-          "status": "missing"
-        },
-        {
-          "address": "130 Miles Ln APT D",
-          "city": "Watsonville",
-          "price": 3000,
-          "beds": 2,
-          "baths": 1.5,
-          "sqft": 1200,
-          "type": "APARTMENT",
-          "days_on_market": 81,
-          "url": "https://www.zillow.com/homedetails/130-Miles-Ln-APT-D-Watsonville-CA-95076/464955760_zpid/",
-          "source": "zillow",
-          "first_seen": "2026-11-22",
-          "last_seen": "2026-11-22",
-          "consecutive_misses": 2,
-          "status": "missing"
-        },
-        {
-          "address": "375 Clifford Ave APT 205",
-          "city": "Watsonville",
-          "price": 3300,
-          "beds": 2,
-          "baths": 1,
-          "sqft": 962,
-          "type": "APARTMENT",
-          "days_on_market": 1,
-          "url": "https://www.zillow.com/homedetails/375-Clifford-Ave-APT-205-Watsonville-CA-95076/16115536_zpid/",
-          "source": "zillow",
-          "first_seen": "2026-11-22",
-          "last_seen": "2026-11-22",
-          "consecutive_misses": 2,
-          "status": "missing"
-        },
-        {
-          "address": "278 Crestview Dr",
-          "city": "Watsonville",
-          "price": 3300,
-          "beds": 2,
-          "baths": 2,
-          "sqft": 1324,
-          "type": "SINGLE_FAMILY",
-          "days_on_market": 1,
-          "url": "https://www.zillow.com/homedetails/278-Crestview-Dr-Watsonville-CA-95076/16119579_zpid/",
-          "source": "zillow",
-          "first_seen": "2026-11-22",
-          "last_seen": "2026-11-22",
-          "consecutive_misses": 2,
-          "status": "missing"
-        },
-        {
-          "address": "344 Pennsylvania Dr #2",
-          "city": "Watsonville",
-          "price": 3350,
-          "beds": 2,
-          "baths": 1,
-          "sqft": 700,
-          "type": "APARTMENT",
-          "days_on_market": 3,
-          "url": "https://www.zillow.com/homedetails/344-Pennsylvania-Dr-2-Watsonville-CA-95076/351484488_zpid/",
-          "source": "zillow",
-          "first_seen": "2026-11-22",
-          "last_seen": "2026-11-22",
           "consecutive_misses": 2,
           "status": "missing"
         },
@@ -843,7 +745,7 @@
           "source": "zillow",
           "first_seen": "2026-10-11",
           "last_seen": "2026-11-23",
-          "consecutive_misses": 1,
+          "consecutive_misses": 2,
           "status": "missing"
         },
         {
@@ -859,7 +761,7 @@
           "source": "zillow",
           "first_seen": "2026-10-11",
           "last_seen": "2026-11-23",
-          "consecutive_misses": 1,
+          "consecutive_misses": 2,
           "status": "missing"
         },
         {
@@ -875,22 +777,6 @@
           "source": "zillow",
           "first_seen": "2026-11-03",
           "last_seen": "2026-11-23",
-          "consecutive_misses": 1,
-          "status": "missing"
-        },
-        {
-          "address": "135 Monte Vista Ave #B",
-          "city": "Watsonville",
-          "price": 4000,
-          "beds": 3,
-          "baths": 1,
-          "sqft": 1000,
-          "type": "APARTMENT",
-          "days_on_market": 81,
-          "url": "https://www.zillow.com/homedetails/135-Monte-Vista-Ave-B-Watsonville-CA-95076/299229256_zpid/",
-          "source": "zillow",
-          "first_seen": "2026-11-22",
-          "last_seen": "2026-11-22",
           "consecutive_misses": 2,
           "status": "missing"
         },
@@ -923,7 +809,7 @@
           "source": "zillow",
           "first_seen": "2026-11-20",
           "last_seen": "2026-11-23",
-          "consecutive_misses": 1,
+          "consecutive_misses": 2,
           "status": "missing"
         },
         {
@@ -939,22 +825,6 @@
           "source": "zillow",
           "first_seen": "2026-10-18",
           "last_seen": "2026-11-23",
-          "consecutive_misses": 1,
-          "status": "missing"
-        },
-        {
-          "address": "23 Ihlam Pl",
-          "city": "Watsonville",
-          "price": 4300,
-          "beds": 3,
-          "baths": 2.5,
-          "sqft": 1400,
-          "type": "TOWNHOMES",
-          "days_on_market": 36,
-          "url": "https://www.zillow.com/homedetails/23-Ihlam-Pl-Watsonville-CA-95076/318335082_zpid/",
-          "source": "zillow",
-          "first_seen": "2026-11-22",
-          "last_seen": "2026-11-22",
           "consecutive_misses": 2,
           "status": "missing"
         },
@@ -975,6 +845,177 @@
           "status": "active"
         },
         {
+          "address": "48 Jeanette Way",
+          "city": "Watsonville",
+          "price": 4999,
+          "beds": 3,
+          "baths": 2,
+          "sqft": 1408,
+          "type": "SINGLE_FAMILY",
+          "days_on_market": 202,
+          "url": "https://www.zillow.com/homedetails/48-Jeanette-Way-Watsonville-CA-95076/16114108_zpid/",
+          "source": "zillow",
+          "first_seen": "2026-10-11",
+          "last_seen": "2026-11-23",
+          "consecutive_misses": 2,
+          "status": "missing"
+        }
+      ],
+      "recently_rented": [
+        {
+          "address": "109 E High St #A",
+          "city": "Watsonville",
+          "price": 2250,
+          "beds": 1,
+          "baths": 1,
+          "sqft": 500,
+          "type": "APARTMENT",
+          "days_on_market": 25,
+          "url": "https://www.zillow.com/homedetails/109-E-High-St-A-Watsonville-CA-95076/450553548_zpid/",
+          "source": "zillow",
+          "first_seen": "2026-11-22",
+          "last_seen": "2026-11-22",
+          "consecutive_misses": 3,
+          "status": "rented",
+          "removed_date": "2026-12-04"
+        },
+        {
+          "address": "164 Amesti Rd",
+          "city": "Watsonville",
+          "price": 2300,
+          "beds": 1,
+          "baths": 1,
+          "sqft": 690,
+          "type": "SINGLE_FAMILY",
+          "days_on_market": 17,
+          "url": "https://www.zillow.com/homedetails/164-Amesti-Rd-Watsonville-CA-95076/16143900_zpid/",
+          "source": "zillow",
+          "first_seen": "2026-11-22",
+          "last_seen": "2026-11-22",
+          "consecutive_misses": 3,
+          "status": "rented",
+          "removed_date": "2026-12-04"
+        },
+        {
+          "address": "407 Winchester Dr",
+          "city": "Watsonville",
+          "price": 2950,
+          "beds": 2,
+          "baths": 2,
+          "sqft": 1450,
+          "type": "APARTMENT",
+          "days_on_market": 18,
+          "url": "https://www.zillow.com/homedetails/407-Winchester-Dr-Watsonville-CA-95076/16114941_zpid/",
+          "source": "zillow",
+          "first_seen": "2026-11-22",
+          "last_seen": "2026-11-22",
+          "consecutive_misses": 3,
+          "status": "rented",
+          "removed_date": "2026-12-04"
+        },
+        {
+          "address": "130 Miles Ln APT D",
+          "city": "Watsonville",
+          "price": 3000,
+          "beds": 2,
+          "baths": 1.5,
+          "sqft": 1200,
+          "type": "APARTMENT",
+          "days_on_market": 81,
+          "url": "https://www.zillow.com/homedetails/130-Miles-Ln-APT-D-Watsonville-CA-95076/464955760_zpid/",
+          "source": "zillow",
+          "first_seen": "2026-11-22",
+          "last_seen": "2026-11-22",
+          "consecutive_misses": 3,
+          "status": "rented",
+          "removed_date": "2026-12-04"
+        },
+        {
+          "address": "375 Clifford Ave APT 205",
+          "city": "Watsonville",
+          "price": 3300,
+          "beds": 2,
+          "baths": 1,
+          "sqft": 962,
+          "type": "APARTMENT",
+          "days_on_market": 1,
+          "url": "https://www.zillow.com/homedetails/375-Clifford-Ave-APT-205-Watsonville-CA-95076/16115536_zpid/",
+          "source": "zillow",
+          "first_seen": "2026-11-22",
+          "last_seen": "2026-11-22",
+          "consecutive_misses": 3,
+          "status": "rented",
+          "removed_date": "2026-12-04"
+        },
+        {
+          "address": "278 Crestview Dr",
+          "city": "Watsonville",
+          "price": 3300,
+          "beds": 2,
+          "baths": 2,
+          "sqft": 1324,
+          "type": "SINGLE_FAMILY",
+          "days_on_market": 1,
+          "url": "https://www.zillow.com/homedetails/278-Crestview-Dr-Watsonville-CA-95076/16119579_zpid/",
+          "source": "zillow",
+          "first_seen": "2026-11-22",
+          "last_seen": "2026-11-22",
+          "consecutive_misses": 3,
+          "status": "rented",
+          "removed_date": "2026-12-04"
+        },
+        {
+          "address": "344 Pennsylvania Dr #2",
+          "city": "Watsonville",
+          "price": 3350,
+          "beds": 2,
+          "baths": 1,
+          "sqft": 700,
+          "type": "APARTMENT",
+          "days_on_market": 3,
+          "url": "https://www.zillow.com/homedetails/344-Pennsylvania-Dr-2-Watsonville-CA-95076/351484488_zpid/",
+          "source": "zillow",
+          "first_seen": "2026-11-22",
+          "last_seen": "2026-11-22",
+          "consecutive_misses": 3,
+          "status": "rented",
+          "removed_date": "2026-12-04"
+        },
+        {
+          "address": "135 Monte Vista Ave #B",
+          "city": "Watsonville",
+          "price": 4000,
+          "beds": 3,
+          "baths": 1,
+          "sqft": 1000,
+          "type": "APARTMENT",
+          "days_on_market": 81,
+          "url": "https://www.zillow.com/homedetails/135-Monte-Vista-Ave-B-Watsonville-CA-95076/299229256_zpid/",
+          "source": "zillow",
+          "first_seen": "2026-11-22",
+          "last_seen": "2026-11-22",
+          "consecutive_misses": 3,
+          "status": "rented",
+          "removed_date": "2026-12-04"
+        },
+        {
+          "address": "23 Ihlam Pl",
+          "city": "Watsonville",
+          "price": 4300,
+          "beds": 3,
+          "baths": 2.5,
+          "sqft": 1400,
+          "type": "TOWNHOMES",
+          "days_on_market": 36,
+          "url": "https://www.zillow.com/homedetails/23-Ihlam-Pl-Watsonville-CA-95076/318335082_zpid/",
+          "source": "zillow",
+          "first_seen": "2026-11-22",
+          "last_seen": "2026-11-22",
+          "consecutive_misses": 3,
+          "status": "rented",
+          "removed_date": "2026-12-04"
+        },
+        {
           "address": "34 Blackbird Cir",
           "city": "Watsonville",
           "price": 4302,
@@ -987,8 +1028,9 @@
           "source": "zillow",
           "first_seen": "2026-11-22",
           "last_seen": "2026-11-22",
-          "consecutive_misses": 2,
-          "status": "missing"
+          "consecutive_misses": 3,
+          "status": "rented",
+          "removed_date": "2026-12-04"
         },
         {
           "address": "45 Blackbird Cir",
@@ -1003,36 +1045,15 @@
           "source": "zillow",
           "first_seen": "2026-11-22",
           "last_seen": "2026-11-22",
-          "consecutive_misses": 2,
-          "status": "missing"
-        },
-        {
-          "address": "48 Jeanette Way",
-          "city": "Watsonville",
-          "price": 4999,
-          "beds": 3,
-          "baths": 2,
-          "sqft": 1408,
-          "type": "SINGLE_FAMILY",
-          "days_on_market": 202,
-          "url": "https://www.zillow.com/homedetails/48-Jeanette-Way-Watsonville-CA-95076/16114108_zpid/",
-          "source": "zillow",
-          "first_seen": "2026-10-11",
-          "last_seen": "2026-11-23",
-          "consecutive_misses": 1,
-          "status": "missing"
+          "consecutive_misses": 3,
+          "status": "rented",
+          "removed_date": "2026-12-04"
         }
       ],
-      "recently_rented": [],
-      "rented_count": 0
+      "rented_count": 11
     }
   },
   "scrape_history": [
-    {
-      "date": "2026-09-25",
-      "total_active": 28,
-      "new_listings": 0
-    },
     {
       "date": "2026-09-25",
       "total_active": 28,
@@ -1477,6 +1498,11 @@
       "date": "2026-12-04",
       "total_active": 54,
       "new_listings": 4
+    },
+    {
+      "date": "2026-12-04",
+      "total_active": 41,
+      "new_listings": 5
     }
   ]
 }
